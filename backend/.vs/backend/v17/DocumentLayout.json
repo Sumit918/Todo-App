@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\TodoList-App\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\controller\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\controller\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\settings\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\settings\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\service\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\service\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\repositories\\todorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\repositories\\todorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\repositories\\itodorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\repositories\\itodorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\dtos\\updatetododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\dtos\\updatetododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|d:\\projects\\todolist-app\\backend\\backend\\dtos\\createtododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E25EF45-9D26-4E0D-A6BC-2062A7946618}|backend\\backend.csproj|solutionrelative:backend\\dtos\\createtododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\.gitignore",
+              "RelativeDocumentMoniker": "backend\\.gitignore",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\.gitignore",
+              "RelativeToolTip": "backend\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-28T16:24:20.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\TodoItem.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Models\\TodoItem.cs",
+              "RelativeToolTip": "backend\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:55:42.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITodoRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Repositories\\ITodoRepository.cs",
+              "RelativeDocumentMoniker": "backend\\Repositories\\ITodoRepository.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Repositories\\ITodoRepository.cs",
+              "RelativeToolTip": "backend\\Repositories\\ITodoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:56:57.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Repositories\\TodoRepository.cs",
+              "RelativeDocumentMoniker": "backend\\Repositories\\TodoRepository.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Repositories\\TodoRepository.cs",
+              "RelativeToolTip": "backend\\Repositories\\TodoRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:00:22.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoService.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Service\\TodoService.cs",
+              "RelativeDocumentMoniker": "backend\\Service\\TodoService.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Service\\TodoService.cs",
+              "RelativeToolTip": "backend\\Service\\TodoService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:35:10.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\Program.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Program.cs",
+              "RelativeToolTip": "backend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:38:59.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateTodoDto.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\DTOs\\UpdateTodoDto.cs",
+              "RelativeDocumentMoniker": "backend\\DTOs\\UpdateTodoDto.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\DTOs\\UpdateTodoDto.cs",
+              "RelativeToolTip": "backend\\DTOs\\UpdateTodoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:36:19.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MongoDbSettings.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Settings\\MongoDbSettings.cs",
+              "RelativeDocumentMoniker": "backend\\Settings\\MongoDbSettings.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Settings\\MongoDbSettings.cs",
+              "RelativeToolTip": "backend\\Settings\\MongoDbSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:05:33.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateTodoDto.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\DTOs\\CreateTodoDto.cs",
+              "RelativeDocumentMoniker": "backend\\DTOs\\CreateTodoDto.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\DTOs\\CreateTodoDto.cs",
+              "RelativeToolTip": "backend\\DTOs\\CreateTodoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:36:17.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\Controller\\TodoController.cs",
+              "RelativeDocumentMoniker": "backend\\Controller\\TodoController.cs",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\Controller\\TodoController.cs",
+              "RelativeToolTip": "backend\\Controller\\TodoController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:38:33.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\TodoList-App\\backend\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\appsettings.json",
+              "ToolTip": "D:\\Projects\\TodoList-App\\backend\\backend\\appsettings.json",
+              "RelativeToolTip": "backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T02:55:29.916Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
